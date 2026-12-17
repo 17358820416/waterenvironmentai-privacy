@@ -82,7 +82,7 @@ This Privacy Policy may be updated as the platform develops or its services chan
 
 For privacy-related questions or requests, please contact:
 
-**Email:** [YOUR CONTACT EMAIL]
+**Email:** waterenvironmentai@outlook.com
 
 ---
 
